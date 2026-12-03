@@ -14,7 +14,8 @@
       "body": [
         "A vision-based counting system installed over a production conveyor. Coconuts are detected and tracked in real time under controlled lighting, with the running count displayed at the line.",
         "Operators set a target quantity and conveyor speed is regulated automatically to meet it. A connected web interface holds full count history and trend analysis, providing per-shift and per-batch visibility."
-      ]
+      ],
+      "published": true
     },
     {
       "id": "smart-shelf",
@@ -28,7 +29,8 @@
       "body": [
         "Weight-based sensing beneath each shelf row measures remaining units continuously. Removal of a unit triggers product-specific advertising on an adjacent display.",
         "The system supports multiple products within a single row and scales across a retail floor. An analytics backend provides restock recommendations, consumption forecasting, and analysis of demand peaks and trends."
-      ]
+      ],
+      "published": false
     },
     {
       "id": "liquid-level",
@@ -41,7 +43,8 @@
       "body": [
         "Sensor-based monitoring of liquid levels across a beverage manufacturing facility, providing continuous visibility in place of manual inspection.",
         "Units are waterproofed and constructed to hold calibration under sustained high temperature and heavy machine vibration."
-      ]
+      ],
+      "published": true
     },
     {
       "id": "facility-layout",
@@ -54,7 +57,8 @@
       "body": [
         "Engineering-level 3D modelling and 2D floor layouts for a manufacturing facility, supporting space management, operational flow and future system integration.",
         "The work included internal partitioning across office and production areas, with doors, windows and access points, along with a front yard remodel and a front wall design aligned to the company's corporate identity."
-      ]
+      ],
+      "published": true
     },
     {
       "id": "electronic-enclosure",
@@ -67,8 +71,10 @@
       "body": [
         "Custom electronic enclosure for a vehicle-mounted system, with 3D CAD design and mounting for the PCBs, sensors, batteries and accessories it houses.",
         "Rated IP65 and made from a UV-resistant engineering thermoplastic, with thermal analysis confirming performance under intermittent exposure up to 70°C."
-      ]
+      ],
+      "published": true
     }
   ],
-  "_comment_home": "The first four projects in this list appear on the home page. All of them appear on the Projects page. Reorder the list to choose which four."
+  "_comment_home": "The first four published projects appear on the home page. All published projects appear on the Projects page. Reorder the list to choose which four.",
+  "_comment_published": "Set \"published\": false to hide a project everywhere on the site without deleting it. Set it back to true to bring it back."
 }

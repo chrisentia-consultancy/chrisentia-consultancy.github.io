@@ -534,6 +534,8 @@ function build() {
   const site = readJSON(path.join(ROOT, 'data', 'site.json'));
   const services = readJSON(path.join(ROOT, 'data', 'services.json'));
   const projects = readJSON(path.join(ROOT, 'data', 'projects.json'));
+  // A project with "published": false stays in the file but is left off the site.
+  projects.projects = projects.projects.filter((p) => p.published !== false);
   const clients = readJSON(path.join(ROOT, 'data', 'clients.json'));
   const why = readJSON(path.join(ROOT, 'data', 'why.json'));
   const process = readJSON(path.join(ROOT, 'data', 'process.json'));
